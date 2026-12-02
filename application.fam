@@ -1,0 +1,13 @@
+App(
+    appid="anthill",
+    name="Anthill",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="anthill_main",
+    requires=["gui", "storage", "notification"],
+    stack_size=4 * 1024,
+    fap_icon="icon.png",
+    fap_category="Games",
+    fap_version="1.0",
+    fap_description="Ant colony sim: lead the black colony, raid the red nest, kill the red queen",
+    sources=["main.c", "game.c", "draw.c"],
+)

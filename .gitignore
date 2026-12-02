@@ -1,0 +1,6 @@
+dist/
+.vscode/
+host/host_sim
+host/*.dSYM
+host/out/
+flipperzero-firmware
