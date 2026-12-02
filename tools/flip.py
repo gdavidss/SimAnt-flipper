@@ -5,7 +5,7 @@
   STEP: up|down|left|right|ok|back[:long]   press a key (short by default)
         wait:MS                              sleep
         shot:FILE.png                        save current screen (4x)
-        launch:/ext/apps/Games/simant.fap    (CLI, before RPC starts)
+        launch:/ext/apps/Games/anthill.fap   (CLI, runs before the RPC steps)
 """
 import sys, time, serial, glob
 from PIL import Image
