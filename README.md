@@ -1,6 +1,6 @@
-# Anthill
+# SimAnt
 
-An ant colony sim for the Flipper Zero. You are one black ant. Find food, carry it home, grow the colony, and lead an army into the red nest to kill their queen.
+SimAnt port for the Flipper Zero. You are one black ant. Find food, carry it home, grow the colony, and lead an army into the red nest to kill their queen.
 
 ![Anthill on the Flipper Zero](docs/screens.png)
 
